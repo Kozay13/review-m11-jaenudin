@@ -150,19 +150,19 @@ Uji coba berhasil dilakukan dengan penyesuaian sumber dataset NEU dan struktur f
 
 ### 8.1 Grafik Training dan Validation Accuracy
 
-![Grafik Training dan Validation Accuracy](images/grafik_accuracy.png)
+### Dokumentasi Hasil Google Colab
 
-### 8.2 Grafik Training dan Validation Loss
+#### 1. Grafik Training & Validation Accuracy
+![Grafik Accuracy](grafik_accuracy.png)
 
-![Grafik Training dan Validation Loss](images/grafik_loss.png)
+#### 2. Grafik Training & Validation Loss
+![Grafik Loss](grafik_loss.png)
 
-### 8.3 Classification Report
+#### 3. Classification Report
+![Classification Report](classification_report.png)
 
-![Classification Report](images/classification_report.png)
-
-### 8.4 Confusion Matrix
-
-![Confusion Matrix](images/confusion_matrix.png)
+#### 4. Confusion Matrix
+![Confusion Matrix](confusion_matrix.png)
 
 ## 9. Sumber
 
